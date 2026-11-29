@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café Menu</title>
+<meta name="description" content="Hot drinks, iced coffee, fresh juice and desserts. Scan, open, order.">
+<meta name="theme-color" content="#f6f1ea">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #f6f1ea; color: #231d1c;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .card { background: #fffdfb; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(35,29,28,.06), 0 12px 32px rgba(35,29,28,.07); }
+  .brand { padding: 34px 24px 22px; text-align: center; }
+  .kicker { margin: 0 0 10px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #8b7d74; }
+  h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 40px; line-height: 1.1; letter-spacing: -.01em; }
+  .meta { margin: 12px 0 0; font-size: 14px; color: #7d6f66; }
+  figure { margin: 0; }
+  figure img { display: block; width: 100%; height: auto; }
+  main { padding: 8px 24px 4px; }
+  section { padding: 22px 0 6px; }
+  section + section { border-top: 1px solid #ece5de; }
+  h2 { margin: 0 0 4px; font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 24px; letter-spacing: -.01em; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; align-items: baseline; gap: 14px; padding: 12px 0; border-bottom: 1px solid #f1ebe5; }
+  li:last-child { border-bottom: 0; }
+  .item { flex: 1 1 auto; min-width: 0; }
+  .n { display: block; font-weight: 600; font-size: 16px; }
+  .d { display: block; font-size: 13.5px; color: #7d6f66; margin-top: 1px; }
+  .p { flex: 0 0 auto; font-weight: 600; font-size: 16px; color: #2c6b58; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .cur { font-weight: 400; font-size: 12px; color: #6f8d83; letter-spacing: .04em; }
+  footer { padding: 18px 24px 26px; border-top: 1px solid #ece5de; font-size: 13px; color: #7d6f66; }
+  footer p { margin: 0; }
+  @media (min-width: 640px) {
+    .wrap { padding: 40px 24px 64px; }
+    .brand { padding: 48px 40px 28px; }
+    h1 { font-size: 52px; }
+    main { padding: 8px 40px 4px; }
+    footer { padding: 20px 40px 30px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .wrap { max-width: none; padding: 0; }
+    .card { box-shadow: none; border-radius: 0; }
+    section { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <header class="brand">
+      <p class="kicker">Digital menu</p>
+      <h1>Café Menu</h1>
+      <p class="meta">26 items · Prices in EGP</p>
+    </header>
+    <figure><img src="hero.jpg" alt="A cappuccino on a marble cafe table in morning light"></figure>
+    <main>
+      <section><h2>Hot drinks</h2><ul><li><span class="item"><span class="n">Turkish coffee</span><span class="d">Plain, medium or sweet</span></span><span class="p">40 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Espresso</span><span class="d">Single shot</span></span><span class="p">35 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Americano</span></span><span class="p">45 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Cappuccino</span></span><span class="p">55 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Café latte</span></span><span class="p">60 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Nescafé</span></span><span class="p">50 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Hot chocolate</span></span><span class="p">65 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Tea</span></span><span class="p">20 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Mint tea</span><span class="d">Fresh mint</span></span><span class="p">25 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Sahlab</span><span class="d">Cinnamon and nuts</span></span><span class="p">45 <span class="cur">EGP</span></span></li></ul></section><section><h2>Iced coffee</h2><ul><li><span class="item"><span class="n">Iced latte</span></span><span class="p">70 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Iced Spanish latte</span><span class="d">Condensed milk</span></span><span class="p">75 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Frappé</span></span><span class="p">70 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Iced mocha</span></span><span class="p">75 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Iced tea with lemon</span></span><span class="p">40 <span class="cur">EGP</span></span></li></ul></section><section><h2>Fresh juice</h2><ul><li><span class="item"><span class="n">Orange</span></span><span class="p">50 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Mango</span></span><span class="p">70 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Strawberry</span></span><span class="p">60 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Watermelon</span></span><span class="p">50 <span class="cur">EGP</span></span></li></ul></section><section><h2>Desserts</h2><ul><li><span class="item"><span class="n">Cheesecake</span></span><span class="p">80 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Chocolate cake</span></span><span class="p">75 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Croissant</span></span><span class="p">45 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Basbousa</span></span><span class="p">35 <span class="cur">EGP</span></span></li></ul></section><section><h2>Extras</h2><ul><li><span class="item"><span class="n">Mineral water</span></span><span class="p">15 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Soft drink</span></span><span class="p">30 <span class="cur">EGP</span></span></li><li><span class="item"><span class="n">Extra espresso shot</span></span><span class="p">15 <span class="cur">EGP</span></span></li></ul></section>
+    </main>
+    <footer><p>Demo menu. The cafe's own name, logo and prices replace these.</p></footer>
+  </div>
+</div>
+</body>
+</html>
