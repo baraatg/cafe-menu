@@ -151,4 +151,7 @@ body.classic h1{color:var(--red)}
   try{render(DATA);}catch(err){document.getElementById('menu').innerHTML='<p>المنيو</p>';}
   try{fetch('https://script.google.com/macros/s/AKfycbw3-9ZqLsADAKGfBtSTntoQiGv0U7M-PUcmvWXfNBRg-EjxAvHZ-2mAoDJ9IoDHze3O/exec?format=json').then(function(r){return r.json();}).then(function(n){if(n&&n.sections&&n.sections.length)render(n);}).catch(function(){});}catch(e){}
 })();
-</script></body></html>
+</script><style>#homeBtn{position:fixed;bottom:18px;inset-inline-end:14px;z-index:50;display:flex;align-items:center;gap:6px;padding:10px 14px;border:0;border-radius:999px;background:var(--red);color:#fff;font:700 14px inherit;font-family:inherit;box-shadow:0 3px 10px rgba(0,0,0,.3);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .2s,transform .2s}#homeBtn.show{opacity:1;pointer-events:auto;transform:none}#homeBtn svg{width:18px;height:18px;fill:currentColor}</style>
+<button id="homeBtn" type="button" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/></svg><span>الرئيسية · Home</span></button>
+<script>(function(){var b=document.getElementById('homeBtn');function f(){b.classList.toggle('show',(window.pageYOffset||document.documentElement.scrollTop)>400);}window.addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();</script>
+</body></html>
