@@ -112,7 +112,7 @@ body.classic h1{color:var(--red)}
     return h;
   }
   function popup(b){
-    var bb={facebook:b.facebook,whatsapp:tel(b.whatsapp)?'https://wa.me/'+tel(b.whatsapp).replace(/^\+/,''):'',instagram:b.instagram,tiktok:b.tiktok};
+    var bb={facebook:'https://www.facebook.com/share/1LYKwrfg7j/?mibextid=wwXIfr',whatsapp:tel(b.whatsapp)?'https://wa.me/'+tel(b.whatsapp).replace(/^\+/,''):'',instagram:b.instagram,tiktok:b.tiktok};
     var soc=[['facebook','Facebook'],['whatsapp','WhatsApp'],['instagram','Instagram'],['tiktok','TikTok']].filter(function(k){return url(bb[k[0]]);});
     if(!soc.length)return;
     try{if(localStorage.getItem('mk_follow'))return;}catch(e){}
