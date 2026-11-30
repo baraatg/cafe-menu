@@ -89,7 +89,7 @@ body.classic h1{color:var(--red)}
     return '<li><div class="r"><span class="en"><span>'+esc(it.en)+'</span><i class="dots"></i></span><span class="p">'+esc(it.price)+'</span><span class="ar"><span>'+esc(it.name)+'</span><i class="dots"></i></span></div>'
       +(it.desc?'<div class="d">'+esc(it.desc)+'</div>':'')+'</li>';
   }
-  var BR=[{n:'ميلكانو كوفي',e:'Milkano Coffee',a:'6 ش شفيق غالي - الهرم',ph:'01064777305',fb:'https://www.facebook.com/share/1LYKwrfg7j/?mibextid=wwXIfr',map:'https://maps.app.goo.gl/jyjok8YCmMyzq4V77'},{n:'ميلكانو كافيه ومطعم',e:'Milkano Coffee & Restaurant',a:'10 ش الظافر متفرع من شارع الهرم',ph:'01063611141',fb:'https://www.facebook.com/share/1CZqv6gC4q/?mibextid=wwXIfr',map:'https://maps.app.goo.gl/PiqKeeNg2oWssCDR9'}];
+  var BR=[{n:'ميلكانو 1',e:'Milkano 1',a:'6 ش شفيق غالي - الهرم',ph:'01064777305',fb:'https://www.facebook.com/share/1LYKwrfg7j/?mibextid=wwXIfr',map:'https://maps.app.goo.gl/jyjok8YCmMyzq4V77'},{n:'ميلكانو 2',e:'Milkano 2',a:'10 ش الظافر متفرع من شارع الهرم',ph:'01063611141',fb:'https://www.facebook.com/share/1CZqv6gC4q/?mibextid=wwXIfr',map:'https://maps.app.goo.gl/PiqKeeNg2oWssCDR9'}];
   function wal(p){return 'https://wa.me/2'+p;}
   function contact(b){
     var h='<div class="brs">'+BR.map(function(x){return '<div class="bc"><h4>'+esc(x.n)+'<small>'+esc(x.e)+'</small></h4><p>'+esc(x.a)+'</p><p class="bb"><a href="tel:'+x.ph+'" target="_top">☎ '+x.ph+'</a><a href="'+wal(x.ph)+'" target="_blank" rel="noopener">WhatsApp</a><a href="'+esc(x.fb)+'" target="_blank" rel="noopener">Facebook</a>'+(x.map?'<a href="'+esc(x.map)+'" target="_blank" rel="noopener">📍 الموقع</a>':'')+'</p></div>';}).join('')+'</div>';
